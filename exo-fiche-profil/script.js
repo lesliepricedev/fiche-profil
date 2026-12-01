@@ -58,11 +58,11 @@ function sayHello(name) {
 }
 
 sayHello("Harena");
-sayHello("Noémi");
+sayHello("Noémie");
 
 function presentProfile(profile) {
 
-    return (`Bonjour ${profile.firstName} !`);
+    return (`Bonjour, Je suis ${profile.firstName} ${profile.lastName}, j'habite à ${profile.city} et j'ai ${profile.followersCount} abonnés !`);
 
 }
 let presentation = presentProfile(profile);
@@ -70,7 +70,7 @@ let presentation = presentProfile(profile);
 console.log(presentation);
 
 function logProfile(profile) {
-    console.log(`Bonjour ${profile.firstName} !`);
+    console.log(`Bonjour, Je suis ${profile.firstName}  ${profile.lastName},j'habite à ${profile.city} et j'ai ${profile.followersCount} abonnés !`);
 }
  logProfile(profile);
 
