@@ -1,5 +1,4 @@
-let title = "Fiche profil prête!";
-console.log(title);
+console.log("Fiche profil prête!");
 
 const firstName = "Leslie";
 const lastName = "Price";
@@ -25,7 +24,7 @@ const profile = {
     lastName: "Price",
     city: "Mendoza",
     age : 39,
-    followersCount: 109,
+    followersCount: 110,
     isVerified: false,
 
 }
@@ -37,3 +36,42 @@ profile.job = "Développeuse Web";
 profile.city = "Lyon";
 
 console.log(profile);
+
+const interests = ["tango", "yoga", "bricolage"];
+
+console.log(interests[0], ", ", interests[interests.length -1], ",", interests.length);
+interests.unshift("raclette");
+interests.push("vélo");
+
+profile.interests = interests;
+
+console.log(profile);
+
+function sayWelcome() {
+    console.log("Bienvenue sur ton profil !");
+}
+
+sayWelcome();
+
+function sayHello(name) {
+    console.log(`Bonjour ${name} !`);
+}
+
+sayHello("Harena");
+sayHello("Noémi");
+
+function presentProfile(profile) {
+
+    return (`Bonjour ${profile.firstName} !`);
+
+}
+let presentation = presentProfile(profile);
+
+console.log(presentation);
+
+function logProfile(profile) {
+    console.log(`Bonjour ${profile.firstName} !`);
+}
+ logProfile(profile);
+
+
